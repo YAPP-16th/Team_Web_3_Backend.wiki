@@ -6,7 +6,7 @@
 
 [04. Junit, Rest Assure](https://github.com/YAPP-16th/Team_Web_3_Backend/wiki/04.-Junit,-Rest-Assure)
 
-[https://github.com/YAPP-16th/Team_Web_3_Backend/wiki/05.-Jenkins(%EC%A0%A0%ED%82%A8%EC%8A%A4))
+[05. Jenkins(젠킨스)](https://github.com/YAPP-16th/Team_Web_3_Backend/wiki/05.-Jenkins(%EC%A0%A0%ED%82%A8%EC%8A%A4))
 
 [06. AWS EC2 S3](https://github.com/YAPP-16th/Team_Web_3_Backend/wiki/06.-AWS)
 

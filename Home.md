@@ -8,7 +8,7 @@
 
 [05. Jenkins 젠킨스](https://github.com/YAPP-16th/Team_Web_3_Backend/wiki/05.-Jenkins 젠킨스)
 
-[06. AWS EC2 S3](https://github.com/YAPP-16th/Team_Web_3_Backend/wiki/06.-AWS EC2 S3)
+[06. AWS EC2 S3](https://github.com/YAPP-16th/Team_Web_3_Backend/wiki/06.-AWS)
 
 [07. RDS MYSQL](https://github.com/YAPP-16th/Team_Web_3_Backend/wiki/07.-RDS MYSQL)
 
